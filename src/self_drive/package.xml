@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>self_drive</name>
+  <version>1.0.0</version>
+  <description>양쪽 차선 자율주행, 목적지 이동, 정지 표지판, 지도, Qwen 명령, GUI</description>
+  <maintainer email="jetson@example.com">jetson</maintainer>
+  <license>Apache-2.0</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>
